@@ -20,6 +20,9 @@ Built Angular and TypeScript UI components for banking applications and improved
 | **SportSphere** | Full-stack sports blog using Java Servlets, MySQL, HTML, CSS and JavaScript |
 | **VaultSphere** | JavaFX banking application built with object-oriented programming |
 | **Autonomous Maze-Solving Robot** | HCS12 robot programmed in Assembly for sensor-driven navigation |
+| [**FitPlus**](https://github.com/KrunalsGithub/fitplus-workout-tracker) | Team-built workout planner and tracker using Flask, SQLite and PostgreSQL |
+| [**Image Denoising**](https://github.com/piyushpatel19/CPS843-Group15-Image-Denoising) | Team comparison of denoising methods on BSD68 using MSE, PSNR, SSIM and runtime |
+| **Peer-to-peer file sharing** | Team project in C using a UDP index server and direct TCP transfers |
 
 ## Technologies
 
