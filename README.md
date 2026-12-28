@@ -23,6 +23,7 @@ Built Angular and TypeScript UI components for banking applications and improved
 | [**FitPlus**](https://github.com/KrunalsGithub/fitplus-workout-tracker) | Team-built workout planner and tracker using Flask, SQLite and PostgreSQL |
 | [**Image Denoising**](https://github.com/piyushpatel19/CPS843-Group15-Image-Denoising) | Team comparison of denoising methods on BSD68 using MSE, PSNR, SSIM and runtime |
 | [**Peer-to-peer file sharing**](https://github.com/KrunalsGithub/p2p-file-sharing-case-study) | Team project in C using a UDP index server and direct TCP transfers (case study) |
+| [**COE 758 Cache Controller**](https://github.com/KrunalsGithub/coe758-cache-controller) | Direct-mapped cache controller in VHDL for Spartan-3E |
 
 ## Technologies
 
