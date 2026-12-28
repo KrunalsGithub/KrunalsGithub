@@ -16,13 +16,13 @@ Built Angular and TypeScript UI components for banking applications and improved
 
 | Project | Highlights |
 | :--- | :--- |
-| **GraceAI** | Developing an AI-powered elderly monitoring system with Raspberry Pi 5, OpenCV and edge AI |
+| **GraceAI** | Team capstone: early-warning concept and preliminary vision and speech proofs of concept; proposed Raspberry Pi 5 platform |
 | **SportSphere** | Full-stack sports blog using Java Servlets, MySQL, HTML, CSS and JavaScript |
 | **VaultSphere** | JavaFX banking application built with object-oriented programming |
 | **Autonomous Maze-Solving Robot** | HCS12 robot programmed in Assembly for sensor-driven navigation |
 | [**FitPlus**](https://github.com/KrunalsGithub/fitplus-workout-tracker) | Team-built workout planner and tracker using Flask, SQLite and PostgreSQL |
 | [**Image Denoising**](https://github.com/piyushpatel19/CPS843-Group15-Image-Denoising) | Team comparison of denoising methods on BSD68 using MSE, PSNR, SSIM and runtime |
-| **Peer-to-peer file sharing** | Team project in C using a UDP index server and direct TCP transfers |
+| [**Peer-to-peer file sharing**](https://github.com/KrunalsGithub/p2p-file-sharing-case-study) | Team project in C using a UDP index server and direct TCP transfers (case study) |
 
 ## Technologies
 
