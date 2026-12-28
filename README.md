@@ -17,14 +17,15 @@ Built Angular and TypeScript UI components for banking applications and improved
 | Project | Highlights |
 | :--- | :--- |
 | [**GraceAI**](https://github.com/KrunalsGithub/graceai-prototype-demos) | Team capstone: early-warning concept and preliminary vision and speech proofs of concept; proposed Raspberry Pi 5 platform |
-| **SportSphere** | Full-stack sports blog using Java Servlets, MySQL, HTML, CSS and JavaScript |
-| **VaultSphere** | JavaFX banking application built with object-oriented programming |
-| **Autonomous Maze-Solving Robot** | HCS12 robot programmed in Assembly for sensor-driven navigation |
 | [**FitPlus**](https://github.com/KrunalsGithub/fitplus-workout-tracker) | Team-built workout planner and tracker using Flask, SQLite and PostgreSQL |
 | [**Image Denoising**](https://github.com/piyushpatel19/CPS843-Group15-Image-Denoising) | Team comparison of denoising methods on BSD68 using MSE, PSNR, SSIM and runtime |
 | [**Peer-to-peer file sharing**](https://github.com/KrunalsGithub/p2p-file-sharing-case-study) | Team project in C using a UDP index server and direct TCP transfers (case study) |
 | [**Cache Controller**](https://github.com/KrunalsGithub/cache-controller) | Direct-mapped cache controller in VHDL for Spartan-3E |
 | [**FPGA Pong**](https://github.com/KrunalsGithub/fpga-pong) | VHDL Pong game with VGA output for Spartan-3E |
+| **SportSphere** | Full-stack sports blog using Java Servlets, MySQL, HTML, CSS and JavaScript |
+| **VaultSphere** | JavaFX banking application built with object-oriented programming |
+| **Autonomous Maze-Solving Robot** | HCS12 robot programmed in Assembly for sensor-driven navigation |
+
 
 ## Technologies
 
