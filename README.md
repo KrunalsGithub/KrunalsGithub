@@ -24,6 +24,7 @@ Built Angular and TypeScript UI components for banking applications and improved
 | [**Image Denoising**](https://github.com/piyushpatel19/CPS843-Group15-Image-Denoising) | Team comparison of denoising methods on BSD68 using MSE, PSNR, SSIM and runtime |
 | [**Peer-to-peer file sharing**](https://github.com/KrunalsGithub/p2p-file-sharing-case-study) | Team project in C using a UDP index server and direct TCP transfers (case study) |
 | [**Cache Controller**](https://github.com/KrunalsGithub/cache-controller) | Direct-mapped cache controller in VHDL for Spartan-3E |
+| [**FPGA Pong**](https://github.com/KrunalsGithub/fpga-pong) | VHDL Pong game with VGA output for Spartan-3E |
 
 ## Technologies
 
