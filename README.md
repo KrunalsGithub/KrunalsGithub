@@ -16,7 +16,7 @@ Built Angular and TypeScript UI components for banking applications and improved
 
 | Project | Highlights |
 | :--- | :--- |
-| **GraceAI** | Team capstone: early-warning concept and preliminary vision and speech proofs of concept; proposed Raspberry Pi 5 platform |
+| [**GraceAI**](https://github.com/KrunalsGithub/graceai-prototype-demos) | Team capstone: early-warning concept and preliminary vision and speech proofs of concept; proposed Raspberry Pi 5 platform |
 | **SportSphere** | Full-stack sports blog using Java Servlets, MySQL, HTML, CSS and JavaScript |
 | **VaultSphere** | JavaFX banking application built with object-oriented programming |
 | **Autonomous Maze-Solving Robot** | HCS12 robot programmed in Assembly for sensor-driven navigation |
